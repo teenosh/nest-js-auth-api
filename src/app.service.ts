@@ -1,8 +1,13 @@
 import { Injectable } from '@nestjs/common';
 
+interface UserResponse {
+  id: number;
+  msg: string;
+}
+
 @Injectable()
 export class AppService {
-  getHello(): string {
-    return 'Hello World!';
+  getAnswer(): UserResponse {
+    return {id: 0, msg: "Hello from backend in json"};
   }
 }
